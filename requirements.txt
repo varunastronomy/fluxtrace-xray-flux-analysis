@@ -1,0 +1,1 @@
+# PyXspec is supplied by HEASoft/XSPEC and is not installed from PyPI.

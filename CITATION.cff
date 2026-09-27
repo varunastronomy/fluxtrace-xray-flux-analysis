@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Written permission is required before reuse; approved use must cite this software."
+title: "FluxTrace: X-ray Spectral Model Flux Analysis"
+type: software
+authors:
+  - family-names: "Varun"
+    given-names: "M."
+    affiliation: "CHRIST (Deemed to be University), Bengaluru, India"
+repository-code: "https://github.com/varunastronomy/fluxtrace-xray-flux-analysis"
+abstract: "A PyXspec workflow for model-dependent X-ray flux measurement, confidence reporting, and multi-observation tables."
+keywords: [X-ray astronomy, PyXspec, cflux, spectral flux]
+version: 1.0.0
+date-released: 2026-09-27

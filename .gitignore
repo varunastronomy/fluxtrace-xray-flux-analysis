@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pha
+*.pi
+*.rsp
+*.rmf
+*.arf
+*.xcm
+*.log
+*_flux_report.txt
+Final_flux_report.csv
