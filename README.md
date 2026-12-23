@@ -1,12 +1,18 @@
-<p align="center"><img src="assets/fluxtrace-banner.png" alt="Synthetic FluxTrace cover" width="100%"></p>
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="FluxTrace · Measure model-dependent X-ray fluxes and uncertainties across observations.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # FluxTrace
+
+[Synthetic FluxTrace cover](assets/fluxtrace-banner.png)
 
 ### X-ray spectral model flux measurement and reporting
 
 [![Quality checks](https://github.com/varunastronomy/fluxtrace-xray-flux-analysis/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/fluxtrace-xray-flux-analysis/actions/workflows/quality-checks.yml)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![XSPEC](https://img.shields.io/badge/Backend-PyXspec-6D28D9)](https://heasarc.gsfc.nasa.gov/xanadu/xspec/python/html/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-177E78?logo=python&logoColor=white)](https://www.python.org/)
+[![XSPEC](https://img.shields.io/badge/Backend-PyXspec-177E78)](https://heasarc.gsfc.nasa.gov/xanadu/xspec/python/html/)
 
 FluxTrace is a standalone PyXspec workflow for measuring absorbed, unabsorbed, bolometric, total-model, or selected-component fluxes from saved spectral fits. It applies `cflux`, propagates XSPEC confidence limits in logarithmic flux, writes per-observation reports, and normalizes heterogeneous report values into consolidated CSV tables.
 
